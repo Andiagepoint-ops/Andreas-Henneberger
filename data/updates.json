@@ -1,6 +1,6 @@
 {
- "generated": "2026-11-21T12:43:50+00:00",
- "since": "2024-11-21",
+ "generated": "2026-11-26T13:58:14+00:00",
+ "since": "2024-11-26",
  "sources": {
   "eCFR": {
    "ok": true,
@@ -8,7 +8,7 @@
   },
   "Federal Register": {
    "ok": true,
-   "count": 62
+   "count": 63
   },
   "EU-Amtsblatt": {
    "ok": true,
@@ -16,6 +16,21 @@
   }
  },
  "items": [
+  {
+   "id": "fr-2026-24140",
+   "source": "Federal Register",
+   "kind": "Regelentwurf (NPRM)",
+   "date": "2026-11-27",
+   "title": "Federal Motor Vehicle Safety Standards: Automatic Emergency Braking Systems for Light Vehicles",
+   "url": "https://www.federalregister.gov/documents/2026/11/27/2026-24140/federal-motor-vehicle-safety-standards-automatic-emergency-braking-systems-for-light-vehicles",
+   "summary": "NHTSA proposes to modify Federal Motor Vehicle Safety Standard No. 127; Automatic emergency braking systems for light vehicles. NHTSA proposes to delay the compliance date by two years so that manufacturers have more time to comply with the standard. NHTSA also proposes test procedures for testing the malfunction telltale and to clarify the test speed tolerance. The agency seeks comment on other p",
+   "effective": null,
+   "modules": [
+    "adas"
+   ],
+   "market": "USA",
+   "firstSeen": "2026-11-26"
+  },
   {
    "id": "eu-32025R1706R(02)",
    "source": "EU-Amtsblatt",
