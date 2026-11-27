@@ -1,6 +1,6 @@
 {
- "generated": "2026-11-26T13:58:14+00:00",
- "since": "2024-11-26",
+ "generated": "2026-11-27T13:56:55+00:00",
+ "since": "2024-11-27",
  "sources": {
   "eCFR": {
    "ok": true,
@@ -8,7 +8,7 @@
   },
   "Federal Register": {
    "ok": true,
-   "count": 63
+   "count": 62
   },
   "EU-Amtsblatt": {
    "ok": true,
@@ -2101,19 +2101,6 @@
    ],
    "market": "USA",
    "firstSeen": "2024-12-04"
-  },
-  {
-   "id": "fr-2024-27349",
-   "source": "Federal Register",
-   "kind": "Regel (Final Rule)",
-   "date": "2024-11-26",
-   "title": "Federal Motor Vehicle Safety Standards; Automatic Emergency Braking Systems for Light Vehicles",
-   "url": "https://www.federalregister.gov/documents/2024/11/26/2024-27349/federal-motor-vehicle-safety-standards-automatic-emergency-braking-systems-for-light-vehicles",
-   "summary": "This document grants parts of petitions for reconsideration of a May 9, 2024, final rule that adopted Federal Motor Vehicle Safety Standard (FMVSS) No. 127, \"Automatic Emergency Braking for Light Vehicles,\" which requires automatic emergency braking (AEB), pedestrian automatic emergency braking (PAEB), and forward collision warning (FCW) systems on all new light vehicles. This final rule clarifies",
-   "effective": "2025-01-27",
-   "modules": [],
-   "market": "USA",
-   "firstSeen": "2024-11-26"
   },
   {
    "id": "ecfr-571.139-2023-12-05",
