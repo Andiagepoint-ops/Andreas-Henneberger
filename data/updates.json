@@ -1,6 +1,6 @@
 {
- "generated": "2026-11-27T13:56:55+00:00",
- "since": "2024-11-27",
+ "generated": "2026-12-04T05:19:14+00:00",
+ "since": "2024-12-04",
  "sources": {
   "eCFR": {
    "ok": true,
@@ -11,8 +11,8 @@
    "count": 62
   },
   "EU-Amtsblatt": {
-   "ok": true,
-   "count": 96
+   "ok": false,
+   "error": "The read operation timed out"
   }
  },
  "items": [
