@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-04T05:19:14+00:00",
- "since": "2024-12-04",
+ "generated": "2026-12-05T13:26:39+00:00",
+ "since": "2024-12-05",
  "sources": {
   "eCFR": {
    "ok": true,
@@ -8,14 +8,51 @@
   },
   "Federal Register": {
    "ok": true,
-   "count": 62
+   "count": 61
   },
   "EU-Amtsblatt": {
-   "ok": false,
-   "error": "The read operation timed out"
+   "ok": true,
+   "count": 99
   }
  },
  "items": [
+  {
+   "id": "eu-42026X2601",
+   "source": "EU-Amtsblatt",
+   "kind": "UN-Regelung im EU-Amtsblatt",
+   "date": "2026-12-03",
+   "title": "UN-Regelung Nr. 185 — Einheitliche Bedingungen für die Genehmigung von Kraftfahrzeugen hinsichtlich ihrer automatisierten Fahrsysteme [2026/2601]",
+   "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:42026X2601",
+   "modules": [],
+   "market": "EU",
+   "firstSeen": "2026-12-05"
+  },
+  {
+   "id": "eu-42026X2595",
+   "source": "EU-Amtsblatt",
+   "kind": "UN-Regelung im EU-Amtsblatt",
+   "date": "2026-12-03",
+   "title": "Regelung Nr. 48 der Wirtschaftskommission der Vereinten Nationen für Europa (UNECE) – Einheitliche Bedingungen für die Genehmigung von Fahrzeugen hinsichtlich des Anbaus der Beleuchtungs- und Lichtsignaleinrichtungen [2026/2595]",
+   "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:42026X2595",
+   "modules": [
+    "licht"
+   ],
+   "market": "EU",
+   "firstSeen": "2026-12-05"
+  },
+  {
+   "id": "eu-42026X2583",
+   "source": "EU-Amtsblatt",
+   "kind": "UN-Regelung im EU-Amtsblatt",
+   "date": "2026-12-03",
+   "title": "UN-Regelung Nr. 10 — Einheitliche Bedingungen für die Genehmigung von Fahrzeugen hinsichtlich der elektromagnetischen Verträglichkeit [2026/2583]",
+   "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:42026X2583",
+   "modules": [
+    "hv"
+   ],
+   "market": "EU",
+   "firstSeen": "2026-12-05"
+  },
   {
    "id": "fr-2026-24140",
    "source": "Federal Register",
@@ -2086,21 +2123,6 @@
    "modules": [],
    "market": "USA",
    "firstSeen": "2024-12-11"
-  },
-  {
-   "id": "fr-2024-28165",
-   "source": "Federal Register",
-   "kind": "Regel (Final Rule)",
-   "date": "2024-12-04",
-   "title": "Federal Motor Vehicle Safety Standards; FMVSS No. 213, “Child Restraint Systems,” FMVSS No. 213a, “Child Restraint Systems-Side Impact Protection,” and FMVSS No. 213b, “Child Restraint Systems”-Response to Petitions for Reconsideration; Correction",
-   "url": "https://www.federalregister.gov/documents/2024/12/04/2024-28165/federal-motor-vehicle-safety-standards-fmvss-no-213-child-restraint-systems-fmvss-no-213a-child",
-   "summary": "On October 9, 2024, NHTSA issued a final rule responding to petitions for reconsideration of a June 2022 final rule establishing Federal Motor Vehicle Safety Standard (FMVSS) No. 213a and the December 2023 final rule establishing FMVSS No. 213b. That rule contained an amendatory instruction to amend a section of text that did not exist. This document provides the correct amendatory instruction. It",
-   "effective": "2024-12-04",
-   "modules": [
-    "rueckhalte"
-   ],
-   "market": "USA",
-   "firstSeen": "2024-12-04"
   },
   {
    "id": "ecfr-571.139-2023-12-05",
